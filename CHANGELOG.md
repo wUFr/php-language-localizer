@@ -1,3 +1,10 @@
+## [2.0.1](https://github.com/wUFr/php-language-localizer/compare/v2.0.0...v2.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* use compatible Node.js version for publishing ([1dd8769](https://github.com/wUFr/php-language-localizer/commit/1dd8769a1f8ef992448d855f52d209b3a3c63776))
+
 # [2.0.0](https://github.com/wUFr/php-language-localizer/compare/v1.6.0...v2.0.0) (2026-09-28)
 
 
